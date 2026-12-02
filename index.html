@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Escuela de Metacognición</title>
+  <meta name="description" content="Ingeniería metacognitiva: aprende a usar tu mente y a darle estructura a tu pensamiento. Para nuevos líderes, estudiantes, deportistas y personas que quieren dejar de aplazar sus propósitos. Agenda tu sesión de diagnóstico.">
+  <meta name="keywords" content="metacognición, ingeniería metacognitiva, liderazgo, nuevo jefe, procrastinación, concentración, alto rendimiento, escuela de metacognición">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.TU-DOMINIO.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Escuela de Metacognición">
+  <meta property="og:description" content="Aprende a usar tu mente. Dale estructura a tu pensamiento para dar sentido a lo que ves y a lo que sientes.">
+  <meta property="og:url" content="https://www.TU-DOMINIO.com/">
+  <meta property="og:locale" content="es_MX">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Escuela de Metacognición",
+    "description": "Escuela de ingeniería metacognitiva: entrenamiento para estructurar el pensamiento, tomar decisiones claras y alcanzar alto rendimiento.",
+    "url": "https://www.TU-DOMINIO.com/",
+    "telephone": "+52 55 1321 8103",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Minerva 2A, Col. Ensueños",
+      "addressLocality": "Cuautitlán Izcalli",
+      "addressRegion": "Estado de México",
+      "addressCountry": "MX"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* Layout: columna editorial sobre blanco; tarjetas blancas con sombra fría
+       flotando sobre un gris muy claro; un solo acento azul tinta. */
+    :root {
+      --paper: #ffffff;
+      --mist: #f5f6f8;          /* gris con sesgo frío, fondo de secciones */
+      --ink: #161b2e;           /* texto principal, casi negro azulado */
+      --ink-2: #545a6e;         /* texto secundario */
+      --hair: #e5e7ee;          /* líneas finas */
+      --accent: #2b3f9e;        /* azul tinta */
+      --accent-wash: #eef1fb;
+      --navy: #0f1d3d;          /* encabezado */
+      --gold: #c9a24c;          /* línea divisoria dorada */
+      --on-navy: #ffffff;
+      --on-navy-2: #c3c9db;
+
+      --display: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+      --body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+      --shadow: 0 1px 2px rgba(22,27,46,.04), 0 10px 30px -6px rgba(22,27,46,.09);
+      --shadow-lift: 0 2px 4px rgba(22,27,46,.05), 0 22px 48px -10px rgba(22,27,46,.16);
+      --radius: 14px;
+      --max: 1140px;
+      color-scheme: light;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--body);
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      color: var(--ink);
+      background: var(--paper);
+      -webkit-font-smoothing: antialiased;
+    }
+    img, svg { max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+    h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.08; text-wrap: balance; letter-spacing: -.01em; }
+    h1 em, h2 em { font-style: italic; color: var(--accent); }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding-left: max(20px, env(safe-area-inset-left, 0px));
+      padding-right: max(20px, env(safe-area-inset-right, 0px));
+    }
+    .band { padding-block: clamp(4.5rem, 9vw, 7.5rem); }
+    .band--mist { background: var(--mist); }
+
+    .label {
+      font-size: .75rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase;
+      color: var(--accent);
+    }
+    .lede { font-size: 1.1875rem; color: var(--ink-2); max-width: 36em; }
+    .section-head { display: grid; gap: 1rem; max-width: 46rem; }
+    .section-head h2 { font-size: clamp(2.4rem, 5vw, 3.6rem); }
+
+    /* Botones */
+    .btn {
+      display: inline-flex; align-items: center; gap: .6rem;
+      padding: .95rem 1.6rem; border-radius: 999px;
+      font: 600 1rem/1 var(--body);
+      transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+    }
+    .btn--solid { background: var(--ink); color: var(--paper); box-shadow: var(--shadow); }
+    .btn--solid:hover { transform: translateY(-2px); box-shadow: var(--shadow-lift); }
+    .btn--line { border: 1px solid var(--hair); background: var(--paper); color: var(--ink); }
+    .btn--line:hover { border-color: var(--ink); }
+
+    /* Cabecera */
+    body::before {
+      content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px);
+      z-index: 30; background: var(--navy);
+    }
+    header {
+      position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20;
+      background: var(--navy); color: var(--on-navy);
+      border-bottom: 3px solid var(--gold);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 70px; }
+    .brand { display: flex; align-items: center; gap: .65rem; font-family: var(--display); font-size: 1.45rem; line-height: 1; }
+    .brand-mark { width: 30px; height: 30px; flex: none; color: var(--gold); }
+    .nav-links { display: flex; gap: 2rem; font-size: .9375rem; color: var(--on-navy-2); }
+    .nav-links a:hover { color: var(--on-navy); }
+    .nav .btn--solid { background: var(--gold); color: var(--navy); }
+    .nav .btn { padding: .7rem 1.2rem; font-size: .875rem; }
+
+    /* Hero */
+    .hero { padding-block: clamp(4rem, 9vw, 7rem) clamp(3.5rem, 7vw, 5.5rem); }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+    .hero-copy { display: grid; gap: 1.5rem; min-width: 0; }
+    .hero h1 { font-size: clamp(3rem, 7.2vw, 5.6rem); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: .5rem; }
+    .hero-note { font-size: .875rem; color: var(--ink-2); }
+
+    /* Diagrama: el ciclo metacognitivo */
+    .loop {
+      background: var(--paper); border-radius: 20px; box-shadow: var(--shadow-lift);
+      padding: 1.75rem; display: grid; gap: 1rem;
+    }
+    .loop svg { width: 100%; height: auto; display: block; }
+    .loop-caption { font-size: .875rem; color: var(--ink-2); text-align: center; }
+    .loop .node { fill: var(--paper); stroke: var(--hair); stroke-width: 1.5; }
+    .loop .node-core { fill: var(--accent-wash); stroke: var(--accent); stroke-width: 1.5; }
+    .loop .arc { fill: none; stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 4 6; }
+    .loop .t { font-family: var(--body); font-size: 13px; font-weight: 600; fill: var(--ink); text-anchor: middle; }
+    .loop .t-sub { font-family: var(--body); font-size: 11px; fill: var(--ink-2); text-anchor: middle; }
+    .loop .t-core { font-family: var(--display); font-style: italic; font-size: 22px; fill: var(--accent); text-anchor: middle; }
+    @media (prefers-reduced-motion: no-preference) {
+      .loop .arc { animation: flow 3.5s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -40; } }
+    }
+
+    /* Tarjetas de problemas */
+    .problems { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1.5rem; margin-top: 3.5rem; }
+    .problem {
+      grid-column: span 2;
+      background: var(--paper); border-radius: var(--radius); box-shadow: var(--shadow);
+      padding: 2rem 1.9rem 1.9rem;
+      display: flex; flex-direction: column; gap: 1rem; min-width: 0;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .problem:nth-child(4), .problem:nth-child(5) { grid-column: span 3; }
+    .problem:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); }
+    .who {
+      align-self: flex-start; font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+      color: var(--accent); background: var(--accent-wash); padding: .4rem .7rem; border-radius: 999px;
+    }
+    .problem .thought {
+      font-family: var(--display); font-style: italic; font-size: 1.6rem; line-height: 1.2; color: var(--ink);
+    }
+    .problem .thought::before { content: "“"; color: var(--accent); }
+    .problem .thought::after { content: "”"; color: var(--accent); }
+    .problem p { color: var(--ink-2); font-size: 1rem; }
+    .problem h3 { font-family: var(--body); font-size: 1.125rem; font-weight: 800; color: var(--accent); letter-spacing: 0; line-height: 1.35; }
+    .problems-foot {
+      margin-top: 3rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem;
+      padding-top: 2rem; border-top: 1px solid var(--hair);
+    }
+    .problems-foot p { font-family: var(--display); font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.2; max-width: 30em; }
+
+    /* Solución */
+    .solution { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 6vw, 5rem); align-items: start; }
+    .solution-copy { display: grid; gap: 1.25rem; min-width: 0; }
+    .solution-copy h2 { font-size: clamp(2.6rem, 5.4vw, 4rem); }
+    .definition {
+      margin-top: .75rem; padding: 1.5rem 1.6rem; border-radius: var(--radius);
+      background: var(--mist); display: grid; gap: .4rem;
+    }
+    .definition dt { font-family: var(--display); font-size: 1.5rem; }
+    .definition dt span { font-family: var(--body); font-size: .8125rem; color: var(--ink-2); margin-left: .5rem; }
+    .definition dd { color: var(--ink-2); font-size: 1rem; }
+
+    .pillars { display: grid; gap: 1.1rem; }
+    .pillar {
+      display: grid; grid-template-columns: auto 1fr; gap: 1.25rem; align-items: start;
+      background: var(--paper); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.6rem 1.7rem;
+    }
+    .pillar-icon {
+      width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center;
+      background: var(--accent-wash); color: var(--accent);
+    }
+    .pillar h3 { font-size: 1.65rem; margin-bottom: .25rem; color: var(--accent); }
+    .pillar p { color: var(--ink-2); font-size: 1rem; }
+
+    /* Método: es una secuencia real, por eso va numerado */
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3.5rem; counter-reset: paso; }
+    .step {
+      background: var(--paper); border-radius: var(--radius); box-shadow: var(--shadow);
+      padding: 2rem 1.9rem; display: grid; gap: .6rem; align-content: start; min-width: 0;
+    }
+    .step::before {
+      counter-increment: paso; content: "Paso " counter(paso);
+      font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
+    }
+    .step h3 { font-size: 2rem; color: var(--accent); }
+    .step p { color: var(--ink-2); font-size: 1rem; }
+
+    .outcomes { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 3rem; border-top: 1px solid var(--hair); }
+    .outcome { padding: 1.75rem 1.5rem 0 0; display: grid; gap: .3rem; }
+    .outcome strong { font-family: var(--display); font-weight: 400; font-size: 1.75rem; }
+    .outcome span { color: var(--ink-2); font-size: .9375rem; }
+
+    /* Llamado a la acción */
+    .cta {
+      background: var(--paper); border-radius: 24px; box-shadow: var(--shadow-lift);
+      padding: clamp(2.5rem, 6vw, 4.5rem); display: grid; grid-template-columns: 1.3fr 1fr; gap: 2.5rem; align-items: center;
+    }
+    .cta-copy { display: grid; gap: 1rem; min-width: 0; }
+    .cta h2 { font-size: clamp(2.4rem, 5vw, 3.6rem); }
+    .cta-actions { display: grid; gap: .8rem; justify-items: start; }
+    .contact-list { display: grid; gap: .9rem; margin-top: .5rem; }
+    .contact-list div { display: grid; gap: .1rem; }
+    .contact-list dt { font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); }
+    .contact-list dd { font-weight: 600; }
+
+    footer { padding-block: 2.25rem; border-top: 1px solid var(--hair); font-size: .875rem; color: var(--ink-2); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem; }
+
+    .wa {
+      position: fixed; z-index: 25;
+      right: calc(20px + env(safe-area-inset-right, 0px));
+      bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+      width: 56px; height: 56px; border-radius: 50%; background: #25d366; color: #ffffff;
+      display: grid; place-items: center; box-shadow: var(--shadow-lift); transition: transform .2s ease;
+    }
+    .wa:hover { transform: scale(1.07); }
+
+    /* Entrada del hero: parte de un estado visible */
+    @media (prefers-reduced-motion: no-preference) {
+      .hero-copy > * { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; }
+      .hero-copy > *:nth-child(2) { animation-delay: .08s; }
+      .hero-copy > *:nth-child(3) { animation-delay: .16s; }
+      .hero-copy > *:nth-child(4) { animation-delay: .24s; }
+      @keyframes rise { from { transform: translateY(10px); opacity: .4; } }
+    }
+
+    @media (max-width: 1000px) {
+      .nav-links { display: none; }
+    }
+    @media (max-width: 960px) {
+      .problem, .problem:nth-child(4), .problem:nth-child(5) { grid-column: span 3; }
+      .outcomes { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 820px) {
+      .hero-grid { gap: 2.5rem; }
+      .nav-links { display: none; }
+      .hero-grid, .solution, .cta { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: 1fr; }
+      .loop { max-width: 440px; }
+    }
+    @media (max-width: 620px) {
+      .problems { grid-template-columns: 1fr; }
+      .problem, .problem:nth-child(4), .problem:nth-child(5) { grid-column: auto; }
+      .nav .btn { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap nav">
+      <a href="#" class="brand" aria-label="Escuela de Metacognición, inicio">
+        <svg class="brand-mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <circle cx="16" cy="16" r="13"/><circle cx="16" cy="16" r="6.5"/><circle cx="16" cy="16" r="1.8" fill="currentColor"/>
+        </svg>
+        Escuela de Metacognición
+      </a>
+      <nav class="nav-links" aria-label="Secciones">
+        <a href="#retos">¿Te identificas?</a>
+        <a href="#solucion">La solución</a>
+        <a href="#metodo">Método</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a href="#contacto" class="btn btn--solid">Agenda tu sesión</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="label">Ingeniería metacognitiva</span>
+          <h1>Aprende a usar tu mente. <em>Dale estructura</em> a tu pensamiento.</h1>
+          <p class="lede">Te falta un método para pensar con claridad, no talento ni ganas. Aquí aprendes a dar sentido a lo que ves y a lo que sientes, para actuar con dirección.</p>
+          <div>
+            <div class="hero-actions">
+              <a href="#contacto" class="btn btn--solid">Agenda tu sesión de diagnóstico</a>
+              <a href="#retos" class="btn btn--line">¿Es para mí?</a>
+            </div>
+            <p class="hero-note" style="margin-top:1rem">Sesiones 100% presenciales en Cuautitlán Izcalli</p>
+          </div>
+        </div>
+
+        <figure class="loop" aria-label="El ciclo metacognitivo: ver, sentir y estructurar">
+          <svg viewBox="0 0 360 320" role="img" aria-hidden="true">
+            <path class="arc" d="M180 78 Q 290 110 286 218"/>
+            <path class="arc" d="M262 248 Q 180 300 98 248"/>
+            <path class="arc" d="M74 218 Q 70 110 180 78"/>
+            <circle class="node-core" cx="180" cy="168" r="50"/>
+            <text class="t-core" x="180" y="166">pensar</text>
+            <text class="t-sub" x="180" y="186">sobre lo que piensas</text>
+
+            <circle class="node" cx="180" cy="48" r="34"/>
+            <text class="t" x="180" y="46">Ver</text>
+            <text class="t-sub" x="180" y="61">observar</text>
+
+            <circle class="node" cx="286" cy="238" r="34"/>
+            <text class="t" x="286" y="236">Sentir</text>
+            <text class="t-sub" x="286" y="251">reconocer</text>
+
+            <circle class="node" cx="74" cy="238" r="34"/>
+            <text class="t" x="74" y="236">Estructurar</text>
+            <text class="t-sub" x="74" y="251">decidir</text>
+          </svg>
+          <figcaption class="loop-caption">El ciclo que entrenamos: observas, reconoces lo que sientes y le das orden.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Retos -->
+    <section id="retos" class="band band--mist">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="label">¿Te identificas?</span>
+          <h2>Lo que muchos no logran superar solos</h2>
+          <p class="lede">Si alguno de estos pensamientos te suena familiar, no es falta de capacidad. Es falta de estructura mental.</p>
+        </div>
+
+        <div class="problems">
+          <article class="problem">
+            <span class="who">Nuevo jefe</span>
+            <p class="thought">¿Y si no me toman en serio?</p>
+            <h3>Es tu primera vez como jefe y te da miedo tomar la silla.</h3>
+            <p>Dudas al dar instrucciones, temes equivocarte frente a tu equipo y sientes que todos esperan que ya sepas qué hacer.</p>
+          </article>
+
+          <article class="problem">
+            <span class="who">Nueva responsabilidad</span>
+            <p class="thought">No sé ni por dónde empezar.</p>
+            <h3>Vas a asumir un rol importante y no sabes cómo trabajarlo ni cómo llenar el lugar.</h3>
+            <p>La presión crece, el puesto te queda grande y no tienes un orden claro para organizar tu trabajo.</p>
+          </article>
+
+          <article class="problem">
+            <span class="who">Propósitos de vida</span>
+            <p class="thought">Mañana sí empiezo.</p>
+            <h3>Sabes lo que quieres, pero te cuesta definir un curso de acción y aplazas mucho.</h3>
+            <p>Los días pasan, todo se pospone y la distancia entre lo que quieres y lo que haces se vuelve frustración.</p>
+          </article>
+
+          <article class="problem">
+            <span class="who">Estudiante</span>
+            <p class="thought">Llevo horas aquí y no avanzo.</p>
+            <h3>Te cuesta concentrarte en los trabajos y en lo que importa para tu futuro.</h3>
+            <p>Te distraes con facilidad y sientes que estudias mucho pero aprendes poco.</p>
+          </article>
+
+          <article class="problem">
+            <span class="who">Alto rendimiento</span>
+            <p class="thought">Ya entreno duro. ¿Qué me falta?</p>
+            <h3>Eres deportista o estudiante de alto rendimiento y no hallas cómo sacarte más potencial.</h3>
+            <p>Tu físico y tu esfuerzo ya están ahí. Lo que falta está en cómo piensas en el momento decisivo.</p>
+          </article>
+        </div>
+
+        <div class="problems-foot">
+          <p>Todos tienen algo en común: la mente trabaja sin un orden.</p>
+          <a href="#solucion" class="btn btn--line">Ver la solución</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solución -->
+    <section id="solucion" class="band">
+      <div class="wrap solution">
+        <div class="solution-copy">
+          <span class="label">La solución</span>
+          <h2>Ingeniería <em>metacognitiva</em></h2>
+          <p class="lede">Aprendes a usar tu mente de forma consciente y a darle estructura a tu pensamiento, para dar sentido a lo que ves y a lo que sientes.</p>
+          <p class="lede">Así dejas de reaccionar en automático. El miedo, la duda y la dispersión se vuelven información que sabes leer y ordenar.</p>
+          <dl class="definition">
+            <dt>metacognición <span>sustantivo</span></dt>
+            <dd>Capacidad de observar, regular y dirigir tus propios procesos de pensamiento: saber cómo piensas para decidir mejor cómo actuar.</dd>
+          </dl>
+        </div>
+
+        <div class="pillars">
+          <div class="pillar">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <div>
+              <h3>Lo que ves</h3>
+              <p>Ordenas la información de tu entorno para entender qué está pasando realmente y qué es prioritario.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+            </div>
+            <div>
+              <h3>Lo que sientes</h3>
+              <p>Reconoces tus emociones, como el miedo, la duda o la presión, y las conviertes en información útil.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+            </div>
+            <div>
+              <h3>Cómo lo estructuras</h3>
+              <p>Construyes un sistema de pensamiento propio para decidir, planear y actuar con constancia.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Método -->
+    <section id="metodo" class="band band--mist">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="label">Cómo trabajamos</span>
+          <h2>Un proceso claro, paso a paso</h2>
+          <p class="lede">Acompañamiento personalizado según tu reto: liderazgo, estudios, propósitos personales o alto rendimiento.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <h3>Diagnóstico</h3>
+            <p>Identificamos cómo piensas hoy, dónde se bloquea tu mente y qué te impide avanzar.</p>
+          </div>
+          <div class="step">
+            <h3>Estructura</h3>
+            <p>Aprendes herramientas metacognitivas para ordenar ideas, emociones y prioridades.</p>
+          </div>
+          <div class="step">
+            <h3>Acción</h3>
+            <p>Aplicas lo aprendido en tu trabajo, tu estudio o tu competencia, con seguimiento y ajustes.</p>
+          </div>
+        </div>
+
+        <div class="outcomes">
+          <div class="outcome"><strong>Seguridad</strong><span>para liderar y decidir</span></div>
+          <div class="outcome"><strong>Enfoque</strong><span>en lo que importa para tu futuro</span></div>
+          <div class="outcome"><strong>Constancia</strong><span>para dejar de aplazar tus metas</span></div>
+          <div class="outcome"><strong>Rendimiento</strong><span>para llegar a tu siguiente nivel</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="band">
+      <div class="wrap">
+        <div class="cta">
+          <div class="cta-copy">
+            <span class="label">Da el primer paso</span>
+            <h2>Agenda tu sesión de <em>diagnóstico</em></h2>
+            <p class="lede">Cuéntanos tu reto y te mostramos cómo la ingeniería metacognitiva puede ayudarte.</p>
+            <div class="cta-actions">
+              <a class="btn btn--solid" href="https://wa.me/525513218103?text=Hola%2C%20quiero%20agendar%20mi%20sesi%C3%B3n%20de%20diagn%C3%B3stico" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+            </div>
+          </div>
+          <dl class="contact-list">
+            <div><dt>Teléfono y WhatsApp</dt><dd><a href="tel:+525513218103">55 1321 8103</a></dd></div>
+            <div><dt>Ubicación</dt><dd>Minerva 2A, Col. Ensueños, Cuautitlán Izcalli, Estado de México</dd></div>
+            <div><dt>Modalidad</dt><dd>100% presencial</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Escuela de Metacognición</span>
+      <span>Ingeniería metacognitiva</span>
+    </div>
+  </footer>
+
+  <a class="wa" href="https://wa.me/525513218103" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></svg>
+  </a>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
